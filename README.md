@@ -1,3 +1,17 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-banner-dark.svg">
+    <img src="./assets/sakura-banner-light.svg" alt="Douying-api Sakura Banner" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.9%2B-F06292?style=flat-square&labelColor=FFF0F5" alt="Python 3.9+">
+  <img src="https://img.shields.io/badge/FastAPI-OpenAPI-6BB8F6?style=flat-square&labelColor=E5F4FF" alt="FastAPI">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-5DC2A0?style=flat-square&labelColor=E4F8F0" alt="License"></a>
+  <a href="https://github.com/Angel-Gril/Douying-api/stargazers"><img src="https://img.shields.io/github/stars/Angel-Gril/Douying-api?style=flat-square&color=F0B156&labelColor=FFF4DF" alt="GitHub stars"></a>
+</p>
+
 # Douyin API
 
 一个基于 FastAPI 的短视频链接解析服务，支持抖音、小红书、快手等平台，并提供流式下载代理。
@@ -75,3 +89,15 @@ python -m pytest -q
 ## License
 
 Apache License 2.0。详见 [LICENSE](LICENSE)。
+
+## Star History
+
+<p align="center">
+  <a href="https://www.star-history.com/#Angel-Gril/Douying-api&Date">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Angel-Gril/Douying-api&type=Date&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Angel-Gril/Douying-api&type=Date" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Angel-Gril/Douying-api&type=Date" width="100%" />
+    </picture>
+  </a>
+</p>
